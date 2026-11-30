@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T05:13:14.561293+00:00",
-  "date": "2026-11-29",
+  "generatedAt": "2026-11-30T05:52:10.873359+00:00",
+  "date": "2026-11-30",
   "status": "partial",
   "sources": {
     "weather": null,
@@ -20,7 +20,7 @@
     "source": null
   },
   "hebrew": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "holidays": [],
     "isErevChag": false,
     "isFastDay": false,
@@ -35,11 +35,11 @@
     "source": "hebcal"
   },
   "islamic": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "hijri": {
       "year": 1448,
       "month": 6,
-      "day": 18
+      "day": 19
     },
     "isRamadan": false,
     "ramadanDay": null,
@@ -47,8 +47,8 @@
     "isEidAlFitr": false,
     "isEidAlAdha": false,
     "ramadanStart": "2027-02-08",
-    "daysToRamadan": 71,
-    "daysToEidAlFitr": 101,
+    "daysToRamadan": 70,
+    "daysToEidAlFitr": 100,
     "phase": null,
     "windows": {
       "ramadan_build_up_days": 21,
