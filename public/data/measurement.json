@@ -6,7 +6,7 @@
    "declined": 0,
    "deferred": 0,
    "not_in_this_run": 0,
-   "shown": 96
+   "shown": 94
   },
   "catalogue.idle": {
    "acted": 0,
@@ -30,7 +30,7 @@
    "declined": 0,
    "deferred": 0,
    "not_in_this_run": 0,
-   "shown": 10
+   "shown": 7
   },
   "competitor.purchase_cost": {
    "acted": 0,
@@ -117,10 +117,10 @@
   "reason": null,
   "status": "available"
  },
- "generated_at": "2026-12-01T13:45:53.393507+00:00",
- "inputs_digest": "a519a90275d53eb0b18f240def02611cdc592cdf67d51f026c1d3b1319255a9e",
+ "generated_at": "2026-12-02T19:45:51.821769+00:00",
+ "inputs_digest": "a915bc07f94d4396dcbf2168321ded8b04a833586e550815bb71b2229b058a2d",
  "money": [],
- "run_id": "b0292455558c",
+ "run_id": "91f614087dc8",
  "schema_version": 1,
  "status": "available",
  "totals": {
@@ -129,12 +129,12 @@
   "declined": 0,
   "deferred": 1,
   "not_in_this_run": 0,
-  "shown": 3485
+  "shown": 3480
  },
  "unavailable_reason": null,
  "window": {
   "first": "2026-09-17T09:47:26Z",
   "last": "2026-09-17T09:47:26Z",
-  "pulled_at": "2026-12-01T13:45:54.845397+00:00"
+  "pulled_at": "2026-12-02T19:45:52.360165+00:00"
  }
 }
