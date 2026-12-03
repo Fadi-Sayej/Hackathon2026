@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "collected_at": "2026-12-03T23:21:51.837577+00:00",
+  "collector_version": "smartshelf@1.0.0",
+  "status": "partial",
+  "sources": {
+    "price_transparency": {
+      "status": "ok",
+      "files": 2,
+      "bytes": 8276715,
+      "sha256": "86186d3ce73b0f7acd7c07c405134ec313168607de6c9f3715e24901272b8a9a",
+      "rows": 533258,
+      "stores": 157
+    },
+    "delivery_catalog": {
+      "status": "partial",
+      "files": 16,
+      "bytes": 1825076,
+      "sha256": "6d0cae9f3a47a3bafa397c9f0983cf702c9ec7897b3a406c54ba12894e2d1fb1",
+      "rows": 4866,
+      "venues": 8,
+      "expected": 9,
+      "note": "reached 8 of 9 declared venues",
+      "errors": [
+        "yomyom_kafr_qasim: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://wolt.com/en/isr/petah-tikva/venue/yom-yom'",
+        "For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      ]
+    }
+  }
+}
