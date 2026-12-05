@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:41:08.168431+00:00",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T05:49:33.424420+00:00",
+  "date": "2026-12-05",
   "status": "ok",
   "sources": {
     "weather": "open-meteo",
@@ -9,28 +9,28 @@
     "islamic": "computed_hijri"
   },
   "weather": {
-    "temperatureC": 15.4,
-    "precipitation": 0.13,
-    "windSpeed": 13.8,
+    "temperatureC": 12.5,
+    "precipitation": 0.05,
+    "windSpeed": 11.5,
     "weatherCode": 80,
     "label": "mild",
-    "observedAt": "2026-12-04T14:30",
+    "observedAt": "2026-12-05T07:45",
     "lat": 32.1091501,
     "lon": 34.9624392,
     "source": "open-meteo"
   },
   "hebrew": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "holidays": [
       {
-        "title": "Chanukah: 1 Candle",
-        "hebrew": "חנוכה: א׳ נר",
+        "title": "Chanukah: 2 Candles",
+        "hebrew": "חנוכה: ב׳ נרות",
         "category": "holiday"
       }
     ],
     "isErevChag": false,
     "isFastDay": false,
-    "isShabbatEve": true,
+    "isShabbatEve": false,
     "chametz": null,
     "pesachStart": "2027-04-22",
     "windows": {
@@ -41,11 +41,11 @@
     "source": "hebcal"
   },
   "islamic": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "hijri": {
       "year": 1448,
       "month": 6,
-      "day": 23
+      "day": 24
     },
     "isRamadan": false,
     "ramadanDay": null,
@@ -53,8 +53,8 @@
     "isEidAlFitr": false,
     "isEidAlAdha": false,
     "ramadanStart": "2027-02-08",
-    "daysToRamadan": 66,
-    "daysToEidAlFitr": 96,
+    "daysToRamadan": 65,
+    "daysToEidAlFitr": 95,
     "phase": null,
     "windows": {
       "ramadan_build_up_days": 21,
@@ -64,21 +64,9 @@
     },
     "source": "computed_hijri"
   },
-  "demandSignals": {
-    "מוצרי מכולת": 1.1,
-    "מוצרי מקרר": 1.1
-  },
-  "demandBasis": {
-    "מוצרי מכולת": [
-      "shabbat_eve"
-    ],
-    "מוצרי מקרר": [
-      "shabbat_eve"
-    ]
-  },
-  "activeReasons": [
-    "shabbat_eve"
-  ],
+  "demandSignals": {},
+  "demandBasis": {},
+  "activeReasons": [],
   "shelfLife": {
     "categories": {
       "מחלקת -barista": 2,
