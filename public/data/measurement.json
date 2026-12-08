@@ -6,7 +6,7 @@
    "declined": 0,
    "deferred": 0,
    "not_in_this_run": 0,
-   "shown": 90
+   "shown": 75
   },
   "catalogue.idle": {
    "acted": 0,
@@ -117,10 +117,10 @@
   "reason": null,
   "status": "available"
  },
- "generated_at": "2026-12-07T05:53:24.727220+00:00",
- "inputs_digest": "39a35963aaae5092911508c337ca88c1ddb7da7bb2d34e0344cf233a9158fa6d",
+ "generated_at": "2026-12-08T09:39:38.612116+00:00",
+ "inputs_digest": "6f8ae47337a762f870a315063c71250893a3efe464f8294b3b17b08a651a07c4",
  "money": [],
- "run_id": "cd88123416b9",
+ "run_id": "173002ec0bf6",
  "schema_version": 1,
  "status": "available",
  "totals": {
@@ -129,12 +129,12 @@
   "declined": 0,
   "deferred": 1,
   "not_in_this_run": 0,
-  "shown": 3476
+  "shown": 3461
  },
  "unavailable_reason": null,
  "window": {
   "first": "2026-09-17T09:47:26Z",
   "last": "2026-09-17T09:47:26Z",
-  "pulled_at": "2026-12-07T05:53:25.936648+00:00"
+  "pulled_at": "2026-12-08T09:39:39.712473+00:00"
  }
 }
