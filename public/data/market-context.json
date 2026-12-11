@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T12:39:25.834486+00:00",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T13:19:53.423318+00:00",
+  "date": "2026-12-11",
   "status": "ok",
   "sources": {
     "weather": "open-meteo",
@@ -9,33 +9,28 @@
     "islamic": "computed_hijri"
   },
   "weather": {
-    "temperatureC": 15.9,
+    "temperatureC": 19.1,
     "precipitation": 0.0,
-    "windSpeed": 12.8,
-    "weatherCode": 3,
+    "windSpeed": 7.4,
+    "weatherCode": 0,
     "label": "mild",
-    "observedAt": "2026-12-10T14:30",
+    "observedAt": "2026-12-11T15:15",
     "lat": 32.1091501,
     "lon": 34.9624392,
     "source": "open-meteo"
   },
   "hebrew": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "holidays": [
       {
-        "title": "Chag HaBanot",
-        "hebrew": "חג הבנות",
-        "category": "holiday"
-      },
-      {
-        "title": "Chanukah: 7 Candles",
-        "hebrew": "חנוכה: ז׳ נרות",
+        "title": "Chanukah: 8 Candles",
+        "hebrew": "חנוכה: ח׳ נרות",
         "category": "holiday"
       }
     ],
     "isErevChag": false,
     "isFastDay": false,
-    "isShabbatEve": false,
+    "isShabbatEve": true,
     "chametz": null,
     "pesachStart": "2027-04-22",
     "windows": {
@@ -46,11 +41,11 @@
     "source": "hebcal"
   },
   "islamic": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "hijri": {
       "year": 1448,
-      "month": 6,
-      "day": 29
+      "month": 7,
+      "day": 1
     },
     "isRamadan": false,
     "ramadanDay": null,
@@ -58,8 +53,8 @@
     "isEidAlFitr": false,
     "isEidAlAdha": false,
     "ramadanStart": "2027-02-08",
-    "daysToRamadan": 60,
-    "daysToEidAlFitr": 90,
+    "daysToRamadan": 59,
+    "daysToEidAlFitr": 89,
     "phase": null,
     "windows": {
       "ramadan_build_up_days": 21,
@@ -69,9 +64,21 @@
     },
     "source": "computed_hijri"
   },
-  "demandSignals": {},
-  "demandBasis": {},
-  "activeReasons": [],
+  "demandSignals": {
+    "מוצרי מכולת": 1.1,
+    "מוצרי מקרר": 1.1
+  },
+  "demandBasis": {
+    "מוצרי מכולת": [
+      "shabbat_eve"
+    ],
+    "מוצרי מקרר": [
+      "shabbat_eve"
+    ]
+  },
+  "activeReasons": [
+    "shabbat_eve"
+  ],
   "shelfLife": {
     "categories": {
       "מחלקת -barista": 2,
