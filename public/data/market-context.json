@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T13:35:30.794178+00:00",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-14T12:19:15.608651+00:00",
+  "date": "2026-12-14",
   "status": "ok",
   "sources": {
     "weather": "open-meteo",
@@ -9,25 +9,19 @@
     "islamic": "computed_hijri"
   },
   "weather": {
-    "temperatureC": 19.2,
+    "temperatureC": 15.7,
     "precipitation": 0.0,
-    "windSpeed": 10.1,
-    "weatherCode": 2,
+    "windSpeed": 13.5,
+    "weatherCode": 3,
     "label": "mild",
-    "observedAt": "2026-12-12T15:30",
+    "observedAt": "2026-12-14T14:15",
     "lat": 32.1091501,
     "lon": 34.9624392,
     "source": "open-meteo"
   },
   "hebrew": {
-    "date": "2026-12-12",
-    "holidays": [
-      {
-        "title": "Chanukah: 8th Day",
-        "hebrew": "חנוכה: יום ח׳",
-        "category": "holiday"
-      }
-    ],
+    "date": "2026-12-14",
+    "holidays": [],
     "isErevChag": false,
     "isFastDay": false,
     "isShabbatEve": false,
@@ -41,11 +35,11 @@
     "source": "hebcal"
   },
   "islamic": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "hijri": {
       "year": 1448,
       "month": 7,
-      "day": 2
+      "day": 4
     },
     "isRamadan": false,
     "ramadanDay": null,
@@ -53,8 +47,8 @@
     "isEidAlFitr": false,
     "isEidAlAdha": false,
     "ramadanStart": "2027-02-08",
-    "daysToRamadan": 58,
-    "daysToEidAlFitr": 88,
+    "daysToRamadan": 56,
+    "daysToEidAlFitr": 86,
     "phase": null,
     "windows": {
       "ramadan_build_up_days": 21,
