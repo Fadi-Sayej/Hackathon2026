@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "collected_at": "2026-12-15T18:12:07.479315+00:00",
+  "collector_version": "smartshelf@1.0.0",
+  "status": "ok",
+  "sources": {
+    "price_transparency": {
+      "status": "ok",
+      "files": 2,
+      "bytes": 8255249,
+      "sha256": "ac23ca31135be892c0e444d4765c4d28489528e526a2ba9267becfaf657ddb40",
+      "rows": 532674,
+      "stores": 157
+    },
+    "delivery_catalog": {
+      "status": "ok",
+      "files": 18,
+      "bytes": 1949262,
+      "sha256": "23c4d70ed0dc28c9237f3c4d69e24ef80a66c0491b81a29efc49038d0bd34c22",
+      "rows": 5027,
+      "venues": 9,
+      "expected": 9
+    }
+  }
+}
