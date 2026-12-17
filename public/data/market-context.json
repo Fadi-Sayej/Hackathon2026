@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T11:01:47.338570+00:00",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T04:52:05.497771+00:00",
+  "date": "2026-12-17",
   "status": "ok",
   "sources": {
     "weather": "open-meteo",
@@ -9,18 +9,18 @@
     "islamic": "computed_hijri"
   },
   "weather": {
-    "temperatureC": 16.1,
+    "temperatureC": 11.0,
     "precipitation": 0.0,
-    "windSpeed": 12.8,
+    "windSpeed": 9.7,
     "weatherCode": 3,
     "label": "mild",
-    "observedAt": "2026-12-16T13:00",
+    "observedAt": "2026-12-17T06:45",
     "lat": 32.1091501,
     "lon": 34.9624392,
     "source": "open-meteo"
   },
   "hebrew": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "holidays": [],
     "isErevChag": false,
     "isFastDay": false,
@@ -35,11 +35,11 @@
     "source": "hebcal"
   },
   "islamic": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "hijri": {
       "year": 1448,
       "month": 7,
-      "day": 6
+      "day": 7
     },
     "isRamadan": false,
     "ramadanDay": null,
@@ -47,8 +47,8 @@
     "isEidAlFitr": false,
     "isEidAlAdha": false,
     "ramadanStart": "2027-02-08",
-    "daysToRamadan": 54,
-    "daysToEidAlFitr": 84,
+    "daysToRamadan": 53,
+    "daysToEidAlFitr": 83,
     "phase": null,
     "windows": {
       "ramadan_build_up_days": 21,
