@@ -1,13 +1,5 @@
 {
  "by_family": {
-  "assortment.market_ran_out": {
-   "acted": 0,
-   "decided": 0,
-   "declined": 0,
-   "deferred": 0,
-   "not_in_this_run": 0,
-   "shown": 71
-  },
   "catalogue.idle": {
    "acted": 0,
    "decided": 0,
@@ -30,7 +22,7 @@
    "declined": 0,
    "deferred": 0,
    "not_in_this_run": 0,
-   "shown": 8
+   "shown": 7
   },
   "competitor.purchase_cost": {
    "acted": 0,
@@ -117,10 +109,10 @@
   "reason": null,
   "status": "available"
  },
- "generated_at": "2026-12-17T04:52:03.267570+00:00",
- "inputs_digest": "a32a60688f8fb93e86312d1e8d08d9838b0f4d39765c8f682615afe2ac364885",
+ "generated_at": "2027-01-01T05:11:59.005318+00:00",
+ "inputs_digest": "d31730978d54219d109a25313dca9d5da8a51460a0689d2f95e35fc685325d7e",
  "money": [],
- "run_id": "db3ea1c96891",
+ "run_id": "b1100ebc1233",
  "schema_version": 1,
  "status": "available",
  "totals": {
@@ -129,12 +121,12 @@
   "declined": 0,
   "deferred": 1,
   "not_in_this_run": 0,
-  "shown": 3458
+  "shown": 3386
  },
  "unavailable_reason": null,
  "window": {
   "first": "2026-09-17T09:47:26Z",
   "last": "2026-09-17T09:47:26Z",
-  "pulled_at": "2026-12-17T04:52:04.449826+00:00"
+  "pulled_at": "2027-01-01T05:12:00.155272+00:00"
  }
 }

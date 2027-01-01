@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T04:52:05.497771+00:00",
-  "date": "2026-12-17",
+  "generatedAt": "2027-01-01T05:12:01.207564+00:00",
+  "date": "2027-01-01",
   "status": "ok",
   "sources": {
     "weather": "open-meteo",
@@ -9,22 +9,22 @@
     "islamic": "computed_hijri"
   },
   "weather": {
-    "temperatureC": 11.0,
+    "temperatureC": 8.6,
     "precipitation": 0.0,
-    "windSpeed": 9.7,
-    "weatherCode": 3,
-    "label": "mild",
-    "observedAt": "2026-12-17T06:45",
+    "windSpeed": 6.8,
+    "weatherCode": 1,
+    "label": "cold",
+    "observedAt": "2027-01-01T07:00",
     "lat": 32.1091501,
     "lon": 34.9624392,
     "source": "open-meteo"
   },
   "hebrew": {
-    "date": "2026-12-17",
+    "date": "2027-01-01",
     "holidays": [],
     "isErevChag": false,
     "isFastDay": false,
-    "isShabbatEve": false,
+    "isShabbatEve": true,
     "chametz": null,
     "pesachStart": "2027-04-22",
     "windows": {
@@ -35,11 +35,11 @@
     "source": "hebcal"
   },
   "islamic": {
-    "date": "2026-12-17",
+    "date": "2027-01-01",
     "hijri": {
       "year": 1448,
       "month": 7,
-      "day": 7
+      "day": 22
     },
     "isRamadan": false,
     "ramadanDay": null,
@@ -47,8 +47,8 @@
     "isEidAlFitr": false,
     "isEidAlAdha": false,
     "ramadanStart": "2027-02-08",
-    "daysToRamadan": 53,
-    "daysToEidAlFitr": 83,
+    "daysToRamadan": 38,
+    "daysToEidAlFitr": 68,
     "phase": null,
     "windows": {
       "ramadan_build_up_days": 21,
@@ -58,9 +58,38 @@
     },
     "source": "computed_hijri"
   },
-  "demandSignals": {},
-  "demandBasis": {},
-  "activeReasons": [],
+  "demandSignals": {
+    "משקאות": 0.9,
+    "מחלקת -barista": 0.9,
+    "גלידות": 0.85,
+    "קפואים מצוננים": 0.85,
+    "מוצרי מכולת": 1.1,
+    "מוצרי מקרר": 1.1
+  },
+  "demandBasis": {
+    "משקאות": [
+      "cold_weather"
+    ],
+    "מחלקת -barista": [
+      "cold_weather"
+    ],
+    "גלידות": [
+      "cold_weather"
+    ],
+    "קפואים מצוננים": [
+      "cold_weather"
+    ],
+    "מוצרי מכולת": [
+      "shabbat_eve"
+    ],
+    "מוצרי מקרר": [
+      "shabbat_eve"
+    ]
+  },
+  "activeReasons": [
+    "cold_weather",
+    "shabbat_eve"
+  ],
   "shelfLife": {
     "categories": {
       "מחלקת -barista": 2,
