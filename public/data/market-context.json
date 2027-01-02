@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T05:12:01.207564+00:00",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T04:48:12.942957+00:00",
+  "date": "2027-01-02",
   "status": "ok",
   "sources": {
     "weather": "open-meteo",
@@ -9,22 +9,22 @@
     "islamic": "computed_hijri"
   },
   "weather": {
-    "temperatureC": 8.6,
+    "temperatureC": 6.1,
     "precipitation": 0.0,
-    "windSpeed": 6.8,
-    "weatherCode": 1,
+    "windSpeed": 5.8,
+    "weatherCode": 3,
     "label": "cold",
-    "observedAt": "2027-01-01T07:00",
+    "observedAt": "2027-01-02T06:45",
     "lat": 32.1091501,
     "lon": 34.9624392,
     "source": "open-meteo"
   },
   "hebrew": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "holidays": [],
     "isErevChag": false,
     "isFastDay": false,
-    "isShabbatEve": true,
+    "isShabbatEve": false,
     "chametz": null,
     "pesachStart": "2027-04-22",
     "windows": {
@@ -35,11 +35,11 @@
     "source": "hebcal"
   },
   "islamic": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "hijri": {
       "year": 1448,
       "month": 7,
-      "day": 22
+      "day": 23
     },
     "isRamadan": false,
     "ramadanDay": null,
@@ -47,8 +47,8 @@
     "isEidAlFitr": false,
     "isEidAlAdha": false,
     "ramadanStart": "2027-02-08",
-    "daysToRamadan": 38,
-    "daysToEidAlFitr": 68,
+    "daysToRamadan": 37,
+    "daysToEidAlFitr": 67,
     "phase": null,
     "windows": {
       "ramadan_build_up_days": 21,
@@ -62,9 +62,7 @@
     "משקאות": 0.9,
     "מחלקת -barista": 0.9,
     "גלידות": 0.85,
-    "קפואים מצוננים": 0.85,
-    "מוצרי מכולת": 1.1,
-    "מוצרי מקרר": 1.1
+    "קפואים מצוננים": 0.85
   },
   "demandBasis": {
     "משקאות": [
@@ -78,17 +76,10 @@
     ],
     "קפואים מצוננים": [
       "cold_weather"
-    ],
-    "מוצרי מכולת": [
-      "shabbat_eve"
-    ],
-    "מוצרי מקרר": [
-      "shabbat_eve"
     ]
   },
   "activeReasons": [
-    "cold_weather",
-    "shabbat_eve"
+    "cold_weather"
   ],
   "shelfLife": {
     "categories": {

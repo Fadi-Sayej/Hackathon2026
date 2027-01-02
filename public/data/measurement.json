@@ -109,10 +109,10 @@
   "reason": null,
   "status": "available"
  },
- "generated_at": "2027-01-01T05:11:59.005318+00:00",
- "inputs_digest": "d31730978d54219d109a25313dca9d5da8a51460a0689d2f95e35fc685325d7e",
+ "generated_at": "2027-01-02T04:48:11.090807+00:00",
+ "inputs_digest": "fc455233d841b8a3f471a8abccff2b70c8605a75c47d5819bd735768b5f4b354",
  "money": [],
- "run_id": "b1100ebc1233",
+ "run_id": "2a9b1a1fd53d",
  "schema_version": 1,
  "status": "available",
  "totals": {
@@ -127,6 +127,6 @@
  "window": {
   "first": "2026-09-17T09:47:26Z",
   "last": "2026-09-17T09:47:26Z",
-  "pulled_at": "2027-01-01T05:12:00.155272+00:00"
+  "pulled_at": "2027-01-02T04:48:12.170338+00:00"
  }
 }
